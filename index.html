@@ -42,12 +42,15 @@ h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2.3rem
 section{padding:3.5rem 0;border-top:1px solid var(--line)}
 h2{font-family:'Space Grotesk',sans-serif;font-size:1.9rem;margin:0 0 1.4rem}
 section p{max-width:40rem;margin:0 0 1rem;color:var(--muted)}
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
-.project{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.5rem;display:flex;flex-direction:column}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.project{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.shot{aspect-ratio:16/9;background:var(--line);display:block}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.info{padding:1.4rem 1.5rem 1.5rem;display:flex;flex-direction:column;flex:1}
 .project h3{margin:0 0 .5rem;font-family:'Space Grotesk',sans-serif;font-size:1.2rem}
 .project p{margin:0 0 1rem;flex:1}
-.project a{color:var(--blue);font-weight:600;text-decoration:none}
-.project a:hover{text-decoration:underline}
+.project a.link{color:var(--blue);font-weight:600;text-decoration:none}
+.project a.link:hover{text-decoration:underline}
 .skills{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;padding:0;margin:0}
 .skills li{font-family:'JetBrains Mono',monospace;font-size:.95rem;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.5rem 1rem;color:var(--mint)}
 .contact a.mail{font-family:'Space Grotesk',sans-serif;font-size:1.5rem;color:var(--pink);word-break:break-all}
@@ -103,19 +106,20 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <h2>Projects</h2>
       <div class="projects">
         <article class="project">
-          <h3>NEU Library Log</h3>
-          <p>A library logging system that records entries for the New Era University library.</p>
-          <a href="https://github.com/kristinefaithbarsalote-sv/neu-library-log">View on GitHub</a>
+          <div class="shot"><img src="project1.png" alt="Screenshot of the NEU Library Log project" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="info">
+            <h3>NEU Library Log</h3>
+            <p>A library logging system that records entries for the New Era University library.</p>
+            <a class="link" href="https://github.com/kristinefaithbarsalote-sv/neu-library-log">View on GitHub</a>
+          </div>
         </article>
         <article class="project">
-          <h3>NEU Library Visitor Log</h3>
-          <p>A visitor tracking system that keeps a record of who visits the library and when.</p>
-          <a href="https://github.com/kristinefaithbarsalote-sv/neu-library-visitor-log">View on GitHub</a>
-        </article>
-        <article class="project">
-          <h3>Digital Portfolio</h3>
-          <p>This website, built with HTML and CSS and hosted on GitHub Pages.</p>
-          <a href="https://github.com/kristinefaithbarsalote-sv/kristinefaithbarsalote-sv.github.io">View on GitHub</a>
+          <div class="shot"><img src="project2.png" alt="Screenshot of this portfolio website" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="info">
+            <h3>Digital Portfolio</h3>
+            <p>This website, built with HTML and CSS and hosted on GitHub Pages.</p>
+            <a class="link" href="https://github.com/kristinefaithbarsalote-sv/kristinefaithbarsalote-sv.github.io">View on GitHub</a>
+          </div>
         </article>
       </div>
     </section>
