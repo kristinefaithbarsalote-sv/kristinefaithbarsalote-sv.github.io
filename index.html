@@ -64,6 +64,10 @@ section p{max-width:40rem;margin:0 0 1rem;color:var(--muted)}
 .about{display:grid;grid-template-columns:200px 1fr;gap:2.5rem;align-items:center}
 .photo{width:200px;height:200px;border-radius:50%;border:3px solid var(--mint);background:var(--panel);position:relative;overflow:hidden;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:3rem;color:var(--mint)}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.edu{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:14px;padding:1.4rem 1.6rem;max-width:40rem}
+.edu h3{margin:0 0 .2rem;font-family:'Space Grotesk',sans-serif;font-size:1.2rem}
+.edu .sch{color:var(--blue);font-weight:600;margin:0 0 .4rem}
+.edu .yr{color:var(--muted);margin:0;font-size:.95rem}
 .contact a.mail{font-family:'Space Grotesk',sans-serif;font-size:1.5rem;color:var(--pink);word-break:break-all}
 .contact a.gh{color:var(--blue)}
 footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
@@ -77,6 +81,7 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <a class="logo" href="#top">kristine.dev</a>
       <ul>
         <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -118,6 +123,15 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
       </div>
     </section>
 
+    <section id="education">
+      <h2>Education</h2>
+      <div class="edu">
+        <h3>Bachelor of Science in Information Technology</h3>
+        <p class="sch">New Era University</p>
+        <p class="yr">Currently studying</p>
+      </div>
+    </section>
+
     <section id="projects">
       <h2>Projects</h2>
       <div class="projects">
@@ -134,10 +148,7 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
           <div class="info">
             <h3>Assignment Deadline Planner</h3>
             <p>A mobile app built with Flutter and Dart that helps students keep track of assignments and deadlines in one place.</p>
-            <div class="links">
-              <a class="link" href="https://kristinefaithbarsalote-sv.github.io/assignment-deadline-planner/" target="_blank" rel="noopener">Live demo</a>
-              <a class="link" href="https://github.com/kristinefaithbarsalote-sv/assignment-deadline-planner">View on GitHub</a>
-            </div>
+            <a class="link" href="https://github.com/kristinefaithbarsalote-sv/assignment-deadline-planner">View on GitHub</a>
           </div>
         </article>
       </div>
