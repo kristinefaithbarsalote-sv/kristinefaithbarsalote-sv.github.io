@@ -8,53 +8,59 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f6f3fb; --ink:#241b3a; --muted:#625a78; --line:#ddd5ee;
-  --accent:#6a3fd0; --accent-ink:#ffffff; --card:#ffffff;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#171226; --ink:#f1ecfb; --muted:#b2a9c9; --line:#33294d; --accent:#a98bff; --accent-ink:#171226; --card:#211a36;}
+  color-scheme:dark;
+  --bg:#0e1424; --panel:#161f35; --line:#26324f; --ink:#e9eefc; --muted:#9aa8c7;
+  --blue:#5ac8fa; --pink:#ff8fb8; --mint:#7ee6c1;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;line-height:1.65;font-size:1.05rem}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{max-width:880px;margin:0 auto;padding:0 1.5rem}
-header{padding:1.5rem 0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.5rem}
+header{padding:1.4rem 0;border-bottom:1px solid var(--line)}
 nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
-.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.15rem;text-decoration:none}
+.logo{font-family:'JetBrains Mono',monospace;font-weight:500;text-decoration:none;color:var(--mint)}
 nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
 nav ul a{text-decoration:none;color:var(--muted);font-weight:500}
-nav ul a:hover{color:var(--accent)}
-.hero{padding:4.5rem 0 4rem}
-h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.08;margin:0 0 1.25rem;letter-spacing:-.02em}
-.hero p{max-width:34rem;color:var(--muted);font-size:1.2rem;margin:0 0 2rem}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:.85rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none}
+nav ul a:hover{color:var(--blue)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:4.5rem 0}
+h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2.3rem,6vw,3.9rem);line-height:1.08;margin:0 0 1.2rem;letter-spacing:-.02em}
+.hero p{color:var(--muted);font-size:1.15rem;margin:0 0 2rem;max-width:30rem}
+.btn{display:inline-block;background:var(--blue);color:#06101f;padding:.85rem 1.6rem;border-radius:10px;font-weight:600;text-decoration:none}
 .btn:hover{filter:brightness(1.1)}
 .btn.ghost{background:none;color:var(--ink);border:2px solid var(--line);margin-left:.5rem}
+.code{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-family:'JetBrains Mono',monospace;font-size:.88rem}
+.code .bar{display:flex;gap:.4rem;padding:.8rem 1rem;border-bottom:1px solid var(--line)}
+.code .bar i{width:11px;height:11px;border-radius:50%;background:var(--line)}
+.code .bar i:nth-child(1){background:var(--pink)}.code .bar i:nth-child(2){background:#ffd479}.code .bar i:nth-child(3){background:var(--mint)}
+.code pre{margin:0;padding:1.2rem 1.2rem 1.4rem;overflow-x:auto;line-height:1.7}
+.k{color:var(--pink)}.s{color:var(--mint)}.c{color:var(--blue)}.m{color:var(--muted)}
 section{padding:3.5rem 0;border-top:1px solid var(--line)}
-h2{font-family:Fraunces,serif;font-size:2rem;margin:0 0 1.25rem}
-section p{max-width:38rem;margin:0 0 1rem}
-.projects{display:grid;gap:1.25rem}
-.project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
-.project h3{margin:0 0 .4rem;font-size:1.2rem}
-.project p{color:var(--muted);margin:0 0 .8rem}
-.project a{color:var(--accent);font-weight:600}
+h2{font-family:'Space Grotesk',sans-serif;font-size:1.9rem;margin:0 0 1.4rem}
+section p{max-width:40rem;margin:0 0 1rem;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.project{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.5rem;display:flex;flex-direction:column}
+.project h3{margin:0 0 .5rem;font-family:'Space Grotesk',sans-serif;font-size:1.2rem}
+.project p{margin:0 0 1rem;flex:1}
+.project a{color:var(--blue);font-weight:600;text-decoration:none}
+.project a:hover{text-decoration:underline}
 .skills{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;padding:0;margin:0}
-.skills li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.5rem 1.2rem;font-weight:500}
-.contact a.mail{font-family:Fraunces,serif;font-size:1.4rem;color:var(--accent);word-break:break-all}
+.skills li{font-family:'JetBrains Mono',monospace;font-size:.95rem;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.5rem 1rem;color:var(--mint)}
+.contact a.mail{font-family:'Space Grotesk',sans-serif;font-size:1.5rem;color:var(--pink);word-break:break-all}
+.contact a.gh{color:var(--blue)}
 footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
-@media (max-width:520px){.btn.ghost{margin:.6rem 0 0}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding:3rem 0}.btn.ghost{margin:.6rem 0 0}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <nav aria-label="Main">
-      <a class="logo" href="#top">Kristine Barsalote</a>
+      <a class="logo" href="#top">kristine.dev</a>
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
@@ -68,10 +74,23 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <main id="top">
   <div class="wrap">
     <div class="hero">
-      <h1>Hi, I'm Kristine. I build apps and websites.</h1>
-      <p>BSIT student at New Era University, learning to turn ideas into working software with Flutter, Dart, HTML, and CSS.</p>
-      <a class="btn" href="#projects">See my projects</a>
-      <a class="btn ghost" href="#contact">Contact me</a>
+      <div>
+        <h1>Hi, I'm Kristine. I build apps and websites.</h1>
+        <p>BSIT student at New Era University, learning to turn ideas into working software with Flutter, Dart, HTML, and CSS.</p>
+        <a class="btn" href="#projects">See my projects</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+      <div class="code" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="m">// kristine.dart</span>
+<span class="k">class</span> <span class="c">Developer</span> {
+  <span class="k">final</span> name = <span class="s">'Kristine Faith'</span>;
+  <span class="k">final</span> school = <span class="s">'New Era University'</span>;
+  <span class="k">final</span> course = <span class="s">'BSIT'</span>;
+  <span class="k">final</span> tools = [<span class="s">'Flutter'</span>,
+    <span class="s">'Dart'</span>, <span class="s">'HTML'</span>, <span class="s">'CSS'</span>];
+}</pre>
+      </div>
     </div>
 
     <section id="about">
@@ -115,7 +134,7 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <h2>Contact</h2>
       <p>Want to work together or just say hi? Send me an email.</p>
       <p><a class="mail" href="mailto:kristinebarsalote84@gmail.com">kristinebarsalote84@gmail.com</a></p>
-      <p><a href="https://github.com/kristinefaithbarsalote-sv">github.com/kristinefaithbarsalote-sv</a></p>
+      <p><a class="gh" href="https://github.com/kristinefaithbarsalote-sv">github.com/kristinefaithbarsalote-sv</a></p>
     </section>
   </div>
 </main>
