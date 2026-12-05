@@ -51,8 +51,16 @@ section p{max-width:40rem;margin:0 0 1rem;color:var(--muted)}
 .project p{margin:0 0 1rem;flex:1}
 .project a.link{color:var(--blue);font-weight:600;text-decoration:none}
 .project a.link:hover{text-decoration:underline}
-.skills{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;padding:0;margin:0}
-.skills li{font-family:'JetBrains Mono',monospace;font-size:.95rem;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:.5rem 1rem;color:var(--mint)}
+.links{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;list-style:none;padding:0;margin:0}
+.skills li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.3rem;display:flex;flex-direction:column;gap:.9rem}
+.skills .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-weight:500;font-size:1.05rem;color:#06101f}
+.skills li:nth-child(1) .ic{background:var(--blue)}
+.skills li:nth-child(2) .ic{background:var(--mint)}
+.skills li:nth-child(3) .ic{background:var(--pink)}
+.skills li:nth-child(4) .ic{background:#ffd479}
+.skills strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:1.15rem}
+.skills span.d{color:var(--muted);font-size:.95rem;line-height:1.5}
 .contact a.mail{font-family:'Space Grotesk',sans-serif;font-size:1.5rem;color:var(--pink);word-break:break-all}
 .contact a.gh{color:var(--blue)}
 footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
@@ -118,7 +126,10 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
           <div class="info">
             <h3>Assignment Deadline Planner</h3>
             <p>A mobile app built with Flutter and Dart that helps students keep track of assignments and deadlines in one place.</p>
-            <a class="link" href="https://github.com/kristinefaithbarsalote-sv/assignment-deadline-planner">View on GitHub</a>
+            <div class="links">
+              <a class="link" href="https://kristinefaithbarsalote-sv.github.io/assignment-deadline-planner/" target="_blank" rel="noopener">Live demo</a>
+              <a class="link" href="https://github.com/kristinefaithbarsalote-sv/assignment-deadline-planner">View on GitHub</a>
+            </div>
           </div>
         </article>
       </div>
@@ -127,10 +138,10 @@ footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-s
     <section id="skills">
       <h2>Skills</h2>
       <ul class="skills">
-        <li>Flutter</li>
-        <li>Dart</li>
-        <li>HTML</li>
-        <li>CSS</li>
+        <li><div class="ic">Fl</div><div><strong>Flutter</strong><span class="d">Building mobile apps</span></div></li>
+        <li><div class="ic">Da</div><div><strong>Dart</strong><span class="d">The language behind Flutter apps</span></div></li>
+        <li><div class="ic">&lt;/&gt;</div><div><strong>HTML</strong><span class="d">Structuring web pages</span></div></li>
+        <li><div class="ic">{ }</div><div><strong>CSS</strong><span class="d">Styling and layout</span></div></li>
       </ul>
     </section>
 
